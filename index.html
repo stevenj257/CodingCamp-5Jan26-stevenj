@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplikasi To-Do List Sederhana">
+    <title>My To-Do List | HTML5 Version</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>Todo List</h1>
+        </header>
+
+        <section class="input-section">
+            <form id="todo-form">
+                <div class="input-group">
+                    <input type="text" id="task-input" placeholder="Apa yang ingin dikerjakan?" required aria-label="Task Input">
+                    <input type="date" id="date-input" required aria-label="Due Date">
+                    <button type="submit" id="add-btn" title="Tambah Tugas">+</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="controls-section">
+            <div class="controls">
+                <select id="filter-todo" aria-label="Filter Tasks">
+                    <option value="all">FILTER (ALL)</option>
+                    <option value="completed">COMPLETED</option>
+                    <option value="pending">PENDING</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="list-section">
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>TUGAS</th>
+                            <th>DEADLINE</th>
+                            <th>STATUS</th>
+                            <th>AKSI</th>
+                        </tr>
+                    </thead>
+                    <tbody id="todo-list">
+                        </tbody>
+                </table>
+            </div>
+            <div id="empty-msg" class="empty-state">
+                <p>No task found</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
